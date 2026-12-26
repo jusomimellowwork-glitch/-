@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffe6f0">
+  <title>เครดิตร้านค้า | <ชื่อร้าน></title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="intro" class="intro-screen">
+    <div class="intro-card">
+      <p class="eyebrow">WELCOME TO</p>
+      <h1 id="introShopName"><ชื่อร้าน></h1>
+      <button id="introImageButton" class="intro-image-button" aria-label="แตะเพื่อเข้าสู่เว็บไซต์">
+        <img id="introImage" src="https://placehold.co/700x700/ffd9e8/9b5474?text=YOUR+IMAGE" alt="ภาพหน้าปกร้าน">
+        <span class="tap-hint">แตะรูป 4 ครั้งเพื่อเข้าสู่เว็บไซต์ ✨</span>
+      </button>
+      <div class="tap-track"><div id="tapProgress"></div></div>
+      <p id="tapStatus" class="muted">แตะอีก 4 ครั้งนะคะ</p>
+    </div>
+  </div>
+
+  <main id="mainSite" class="site-shell hidden">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO OUR LITTLE SHOP</p>
+        <h1 id="shopTitle"><ชื่อร้าน></h1>
+        <p id="shopSubtitle">ขอบคุณที่ไว้วางใจและอุดหนุนร้านของเรานะคะ ♡</p>
+      </div>
+      <img id="heroImage" class="hero-image" src="https://placehold.co/900x500/ffd9e8/9b5474?text=SHOP+BANNER" alt="ภาพหน้าร้าน">
+    </header>
+
+    <section class="story-section">
+      <div class="section-heading"><h2>♡ มุมสตอรี่ของเรา</h2><span class="muted">แตะตัวน้องเพื่อดูรูป</span></div>
+      <div id="characterList" class="character-list"></div>
+    </section>
+
+    <section class="phone-section">
+      <div class="section-heading"><h2>♡ เมนูร้านค้า</h2><span class="muted">แตะแอปเพื่อเปิดใช้งาน</span></div>
+      <div class="phone">
+        <div class="phone-status"><span id="phoneTime">--:--</span><span>●●● ᯤ ▰</span></div>
+        <div class="phone-wallpaper">
+          <div class="phone-date" id="phoneDate"></div>
+          <div id="appGrid" class="app-grid">
+            <button class="app-icon" data-app="reviews"><span class="app-emoji">💌</span><small>รีวิว</small></button>
+            <button class="app-icon" data-app="payment"><span class="app-emoji">💳</span><small>ชำระเงิน</small></button>
+            <button class="app-icon" data-app="contact"><span class="app-emoji">☎️</span><small>ติดต่อร้าน</small></button>
+          </div>
+          <div id="appPanel" class="app-panel hidden">
+            <div class="app-panel-top"><button id="backButton" class="back-button">‹ ย้อนกลับ</button><span id="panelTitle"></span></div>
+            <div id="panelContent" class="panel-content"></div>
+          </div>
+          <div class="phone-dock"><span>♡</span><span>🌷</span><span>⭐</span><span>🎀</span></div>
+        </div>
+        <div class="phone-homebar"></div>
+      </div>
+    </section>
+    <footer>ขอบคุณที่แวะมาอุดหนุนนะคะ ♡ <span id="footerShopName"><ชื่อร้าน></span></footer>
+  </main>
+
+  <div id="storyModal" class="modal hidden">
+    <div class="modal-card"><button id="closeStory" class="modal-close">×</button><h3 id="storyTitle">Story</h3><img id="storyImage" alt="รูปสตอรี่"><p id="storyCaption"></p></div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
